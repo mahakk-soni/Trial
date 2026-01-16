@@ -1,0 +1,30 @@
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f8ffae 0%, #43c6ac 100%);
+}
+
+.center-content {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 3rem 4rem;
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  text-align: center;
+}
+
+.greeting {
+  font-size: 3rem;
+  color: #2d3a4b;
+  margin-bottom: 1rem;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #4e5d6c;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
